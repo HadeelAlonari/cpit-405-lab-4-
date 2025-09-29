@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Great Auto Parts By Hadeel- Order Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffe6f0;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 60%;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+    }
+
+    h1 {
+      text-align: center;
+      color: #d63384; 
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin: 10px 0 5px;
+      color: #b30059; 
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #f5a6c7;
+      border-radius: 6px;
+      font-size: 14px;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #ff66a3;
+      outline: none;
+      box-shadow: 0 0 6px rgba(255, 102, 163, 0.5);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      background: #ff4d94; 
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s;
+    }
+
+    button:hover {
+      background: #e60073; 
+      transform: scale(1.02);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Great Auto Parts By Hadeel- Order Form</h1>
+    <form>
+      <label for="fname">First Name:</label>
+      <input type="text" id="fname" placeholder="Enter your first name" required>
+
+      <label for="lname">Last Name:</label>
+      <input type="text" id="lname" placeholder="Enter your last name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email address" required>
+
+      <label for="phone">Phone number:</label>
+      <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+      <label for="make">Make:</label>
+      <input type="text" id="make" placeholder="Make" required>
+
+      <label for="model">Model:</label>
+      <input type="text" id="model" placeholder="Model" required>
+
+      <label for="year">Year:</label>
+      <input type="number" id="year" placeholder="Year" min="1900" max="2099" required>
+
+      <label for="date">Date:</label>
+      <input type="date" id="date" required>
+
+      <label for="spare">Spare Part:</label>
+      <input type="text" id="spare" placeholder="Enter the spare part you need" required>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" placeholder="Enter the quantity of the spare part you need" min="1" required>
+
+      <label for="comment">Comment:</label>
+      <textarea id="comment" placeholder="Enter your comment"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
